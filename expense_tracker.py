@@ -19,7 +19,22 @@ def show_expenses():
         print(f"{number}. {expense['description']} - "
         f"{expense['amount']:.2f}")
         
-        
+    def liste():
+        carres=[]
+    for i in range(1,21):
+        carres.append(i**2)
+    print(carres)
+
+def fact():
+    res=1
+    for i in range(2,n+1):
+        res*=i
+    return res
+n=int(input("donner n"))
+f=0
+for j in range(n+1):
+    f+=fact(j)
+print(f)    
         
 def show_total():
     total = sum(item["amount"] for item in expenses)
